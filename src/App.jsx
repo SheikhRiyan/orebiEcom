@@ -1,6 +1,6 @@
 import './App.css'
 import Home from './Components/pages/Home'
-import RootLayout from './Components/layouts/Rootlayout'
+import RootLayout from './Components/layouts/RootLayout'
 import {  Routes, Route } from 'react-router-dom'
 import About from './Components/pages/About'
 import Shop from './Components/pages/Shop'
