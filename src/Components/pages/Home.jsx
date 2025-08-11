@@ -1,10 +1,15 @@
-import React from 'react'
-import Header from '../layouts/Header'
+import Banner from '../layouts/Banner'
+import NewArrival from '../layouts/NewArrival'
+import Sales from '../layouts/Sales'
+import Terms from '../layouts/Terms'
 
 const Home = () => {
   return (
     <>
-    <h1 className='font-bold text-cyan-900 text-center'>Home</h1>
+    <Banner/>
+    <Terms/>
+    <Sales/>
+    <NewArrival/>
     </>
   )
 }
